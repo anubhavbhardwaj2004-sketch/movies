@@ -1,0 +1,243 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #1c1c1c;
+  color: #eee;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background: #e50914;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  color: #fff;
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 0.5rem;
+}
+
+nav ul li {
+  list-style: none;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffd700;
+}
+
+/* Movie Section */
+.movie-section {
+  margin-bottom: 3rem;
+}
+
+.movie-section h2 {
+  color: #ffd700;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+/* Movie Grid */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+/* Movie Card */
+.movie-card {
+  background: #2d2d2d;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.8);
+}
+
+.movie-card h3 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.movie-card p {
+  color: #ccc;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Download Button */
+.download-btn {
+  text-decoration: none;
+  background: #e50914;
+  color: #fff;
+  padding: 0.5rem 1.6rem;
+  border-radius: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 10px rgba(229,9,20,0.6);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.download-btn:hover {
+  background: #ffd700;
+  color: #000;
+  transform: scale(1.1);
+  box-shadow: 0 6px 14px rgba(255, 215, 0, 0.8);
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #666;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 3rem;
+}
+.movie-section {
+  margin-bottom: 3rem;
+}
+
+.movie-section h2 {
+  color: #ffd700;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+/* Movie Grid */
+.movie-grid {
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+
+}
+/* Responsive styles for small phones and devices */
+@media (max-width: 600px) {
+  /* Container takes more width with slight padding */
+  .container {
+    width: 95%;
+    padding: 0 10px;
+  }
+
+  /* Smaller header fonts for mobile */
+  header h1 {
+    font-size: 1.6rem;
+  }
+  header h1 + h1 {
+    font-size: 1rem;
+    margin-top: 0.3rem;
+  }
+
+  /* Navigation stacked vertically for easier tapping */
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 1rem;
+    align-items: center;
+  }
+  nav ul li a {
+    font-size: 0.9rem;
+  }
+
+  /* Movie section heading smaller */
+  .movie-section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Movie grid: 1 or 2 columns depending on screen width */
+  .movie-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)) !important;
+    gap: 1rem;
+  }
+
+  /* Movie cards with smaller padding and box shadow */
+  .movie-card {
+    padding: 0.8rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.6);
+    transition: transform 0.2s ease;
+  }
+
+  /* Smaller images in cards */
+  .movie-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  }
+
+  /* Adjust text sizes for readability */
+  .movie-card h3 {
+    font-size: 1.05rem;
+  }
+  .movie-card p {
+    font-size: 0.8rem;
+    margin-bottom: 0.7rem;
+  }
+
+  /* Smaller download button */
+  .download-btn {
+    padding: 0.4rem 1rem;
+    font-size: 0.85rem;
+    border-radius: 20px;
+  }
+
+  /* Footer text smaller */
+  footer {
+    font-size: 0.8rem;
+    padding: 0.7rem 5px;
+  }
+}
+
+
